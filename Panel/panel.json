@@ -1,9 +1,9 @@
 {
- "version": "1.02",
+ "version": "1.01",
  "files": {
   "all": {
-   "file": "enigma2-plugin-extensions-aladelpanel_1.02_all.ipk",
-   "sha256": "5dacbff9bcf9e5219cbc310e798eeaee289b753f6fc5600b092c8a2a03e95ac9"
+   "file": "enigma2-plugin-extensions-aladelpanel_1.01_all.ipk",
+   "sha256": "b66b862949fe1827649f95bf3bb7d8c516af2cffdd744caa95d18ec2cbf82157"
   }
  }
 }
